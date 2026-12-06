@@ -286,6 +286,16 @@ entries:
     - https://github.com/delta10/helm-charts/releases/download/geoserver-3.0.2/geoserver-3.0.2.tgz
     version: 3.0.2
   - apiVersion: v2
+    appVersion: 3.0.2-r1
+    created: "2026-12-06T20:20:21.754177053Z"
+    description: Open source server for sharing geospatial data
+    digest: b207bb570bed82208c6026def38070b1eacdd73cd8e2ddfa5946889bc5fcbd8b
+    name: geoserver
+    type: application
+    urls:
+    - https://github.com/delta10/helm-charts/releases/download/geoserver-3.0.2-r1/geoserver-3.0.2-r1.tgz
+    version: 3.0.2-r1
+  - apiVersion: v2
     appVersion: 3.0.1
     created: "2026-08-18T17:42:04.427592872Z"
     description: Open source server for sharing geospatial data
