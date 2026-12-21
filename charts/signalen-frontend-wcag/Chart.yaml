@@ -1,7 +1,6 @@
 apiVersion: v2
 name: signalen-frontend-wcag
-description: Improved accessible (WCAG) frontend for Signalen 1.0
-
+description: Improved accessible (WCAG) frontend for Signalen
 type: application
-version: 0.2.4
-appVersion: 0.2.4
+version: 0.3.0
+appVersion: 0.3.0
